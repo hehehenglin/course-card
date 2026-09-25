@@ -1,0 +1,77 @@
+ul {
+  list-style-type: circle;
+}
+.price {
+  font-size: 30px;
+  margin-bottom: 16px;
+}
+button {
+  width: 100%;
+}
+.btn-cart {
+  margin-bottom: 8px; /* 往下把「直接購買」推開 8px */
+  color: #ffffff;
+  font-size: 18px;
+  background-color: #ff133e;
+  border: 1px solid #ff133e;
+}
+.btn-buy {
+  margin-bottom: 0; /* 不推外距 */
+  color: #ff133e;
+  border: 1px solid #ff133e;
+  background-color: #ffffff;
+  font-size: 18px;
+}
+.card {
+  width: 340px;
+  border: 1px solid #d1d5dc;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+img {
+  width: 100%;
+}
+.card-body {
+  /* padding: 32px 24px; */
+  /* 上 右 下 左（順時針） */
+  padding: 32px 24px 32px 24px;
+}
+button {
+  display: block;
+  box-sizing: border-box;
+  padding: 12px 0; /* 上下留 12px，左右 0 */
+}
+.card-footer {
+  /* 1. 設定文字居中（text-align） */
+  text-align: center;
+
+  /* 2. 上下留白 16px */
+  padding: 16px 0;
+
+  /* 3. 加上頂部的灰色分隔線（border-top） */
+  border-top: 1px solid #d1d5dc;
+
+  /* 4. 微調字體大小與顏色（可選） */
+  /* font-size: 14px; */
+}
+/* 1. 調整 h3 標題 */
+h3 {
+  font-size: 16px; /* 設定大小 */
+  margin-bottom: 16px; /* 往下把清單推開 16px */
+}
+
+/* 2. 調整 ul */
+ul {
+  padding-left: 20px; /* 讓圓點往左靠一點，對齊標題 */
+}
+
+/* 3. 調整清單項目間距 */
+li {
+  margin-bottom: 12px; /* 每行項目之間留 12px */
+  padding-left: 7px;
+}
+.title {
+  border-top: 1px solid #d1d5dc; /* 上方畫線 */
+  margin-top: 24px; /* 把線「向上」推開按鈕 24px */
+  padding-top: 24px; /* 把字「向下」推開線 24px */
+}
